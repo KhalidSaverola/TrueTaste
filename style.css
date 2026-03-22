@@ -1,0 +1,69 @@
+:root {
+    --primary-green: #82AD43;
+    --header-tan: #EBD9C1;
+    --bg-gray: #D9D9D9;
+    --sidebar-tan: #F2E3D2;
+    --active-red: #D29E9E;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: var(--bg-gray);
+}
+
+/* Header Styles */
+header {
+    background-color: var(--header-tan);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-section { display: flex; align-items: center; gap: 10px; }
+.logo-text { color: var(--primary-green); font-size: 24px; font-weight: bold; }
+
+nav a { text-decoration: none; color: black; margin: 0 15px; font-size: 14px; font-weight: bold; }
+
+.header-right { display: flex; align-items: center; gap: 15px; }
+.search-bar { border-radius: 20px; border: 1px solid #ccc; padding: 5px 15px; }
+.sign-in-btn { background: var(--primary-green); color: white; border: none; padding: 8px 20px; border-radius: 15px; cursor: pointer; }
+
+/* Main Layout */
+.container { display: flex; min-height: 85vh; }
+.left-col { flex: 2; padding: 40px; }
+.right-col { flex: 1; padding: 40px; background-color: var(--sidebar-tan); }
+
+/* Form Elements */
+h2 { margin-bottom: 20px; font-size: 22px; }
+input[type="text"], input[type="email"], input[type="tel"] {
+    width: 100%; padding: 15px; margin-bottom: 20px; border: 1px solid #fff; outline: none; box-sizing: border-box;
+}
+
+.address-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+/* Buttons */
+.btn-large {
+    background-color: var(--primary-green);
+    color: white;
+    width: 100%;
+    padding: 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 28px;
+    cursor: pointer;
+    margin-top: 50px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Specific to Page 2 */
+.payment-options { display: flex; gap: 20px; margin-bottom: 30px; }
+.pay-btn {
+    flex: 1; padding: 25px; border-radius: 15px; border: none; font-weight: bold; font-size: 18px; cursor: pointer; background: white; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+.pay-btn.active { background-color: var(--active-red); }
+
+/* Specific to Page 3 */
+.thanks-container { text-align: center; width: 100%; padding: 100px 0; background-color: var(--sidebar-tan); }
+.check-icon { background: var(--primary-green); width: 100px; height: 100px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 50px; color: white; }
